@@ -1,0 +1,14 @@
+packages:
+  "framer-motion": "For page transitions, scroll animations, and fluid interactive elements"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility function to efficiently merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/esnafapp/public/images/hero-pattern.png"
+    description: "Subtle, abstract geometric pattern with Turkish motifs in deep indigo and warm gold tones, very low opacity, perfect for a hero background"
+    aspect_ratio: "16:9"
+
+notes:
+  - Frontend-only implementation with mocked data using React Query and simulated delays
+  - Using wouter for routing
+  - Responsive design targeting mobile-first approach
